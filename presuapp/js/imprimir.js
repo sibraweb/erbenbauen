@@ -81,7 +81,7 @@
       (obra.cliente ? ' · ' + esc(obra.cliente) : '') + (obra.ubicacion ? ' · ' + esc(obra.ubicacion) : '') +
       '<br>Impreso el ' + esc(hoy) + (op.autor ? ' por ' + esc(op.autor) : '') + '</div></header>' +
       hojas.map(hojaHTML).join('') +
-      '<footer>Hecho con PresupuestApp · Erben Bauen · erbenbauen.com.ar — un presupuesto hecho con la app es una referencia, no una oferta.</footer>' +
+      '<footer>Hecho con PresupuestApp · Erben Bauen · www.erbenbauen.com.ar — un presupuesto hecho con la app es una referencia, no una oferta.</footer>' +
       '</body></html>';
 
     var viejo = document.getElementById('presuapp-impresion');
